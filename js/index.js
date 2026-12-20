@@ -1,5 +1,5 @@
 const title = document.querySelector('.title')
-const text = `could find sage template but...`.split('')
+const text = `couldnt find sage template but...`.split('')
 
 // Create container for better responsive layout
 title.style.display = 'flex'
